@@ -68,7 +68,7 @@
                   <p>ta description...</p>
                   <span class="price">À partir de ...€</span>
                 </div>
-                <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?w=200&h=150&fit=crop" alt="Brushing">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=200&h=150&fit=crop" alt="Mèches">
               </div>
               <div class="prestation-item">
                 <div class="prestation-info">
