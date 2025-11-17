@@ -10,7 +10,7 @@
         <h1 class="hero-title">Espace Coiffure</h1>
         <p class="hero-subtitle">Une équipe expérimentée, professionnelle et dynamique</p>
         <div class="hero-buttons">
-          <button class="cta-button primary">Prendre rendez-vous</button>
+          <a href="https://rendezvous.pcscloud.net/RendezVous2"><button class="cta-button primary">Prendre rendez-vous</button></a>
           <button class="cta-button secondary">Découvrir nos services</button>
         </div>
       </div>
@@ -25,30 +25,31 @@
         <h2 class="section-title" :class="{ 'animate': horairesVisible }">Nos Horaires</h2>
         <div class="horaires-grid">
           <div class="horaire-item" :class="{ 'animate': horairesVisible }" style="animation-delay: 0.1s">
-            <div class="horaire-icon">📅</div>
+            <div class="horaire-icon"></div>
             <h3>Mardi - Mercredi</h3>
-            <p>9h - 12h / 14h - 19h</p>
+            <p>9h - 19h</p>
           </div>
           <div class="horaire-item" :class="{ 'animate': horairesVisible }" style="animation-delay: 0.2s">
-            <div class="horaire-icon">🌙</div>
+            <div class="horaire-icon"></div>
             <h3>Jeudi Nocturne</h3>
             <p>Jusqu'à 20h</p>
           </div>
           <div class="horaire-item" :class="{ 'animate': horairesVisible }" style="animation-delay: 0.3s">
-            <div class="horaire-icon">⏰</div>
+            <div class="horaire-icon"></div>
             <h3>Vendredi</h3>
             <p>8h - 19h</p>
           </div>
           <div class="horaire-item" :class="{ 'animate': horairesVisible }" style="animation-delay: 0.4s">
-            <div class="horaire-icon">☀️</div>
+            <div class="horaire-icon"></div>
             <h3>Samedi</h3>
             <p>8h - 16h</p>
           </div>
         </div>
-        <div class="rdv-info" :class="{ 'animate': horairesVisible }" style="animation-delay: 0.5s">
-          <h3>Prise de rendez-vous : 7j/7</h3>
+        <a href="https://rendezvous.pcscloud.net/RendezVous2"><div class="rdv-info" :class="{ 'animate': horairesVisible }" style="animation-delay: 0.5s">
+          <h3>Prise de rendez-vous : 24h/24</h3>
           <p>Réservez votre créneau en ligne ou par téléphone</p>
         </div>
+        </a>
       </div>
     </section>
 
@@ -328,7 +329,7 @@ export default {
 .horaire-item {
   background: white;
   padding: 32px 24px;
-  border-radius: 12px;
+  border-radius: 0px 0px 8px 8px ;
   text-align: center;
   box-shadow: 0 2px 8px rgba(0,0,0,0.06);
   opacity: 0;
@@ -376,12 +377,17 @@ export default {
   background: #6c757d;
   color: white;
   padding: 32px;
-  border-radius: 12px;
+  border-radius: 8px;
   text-align: center;
   opacity: 0;
   transform: translateY(50px);
   transition: all 0.6s ease;
   box-shadow: 0 2px 8px rgba(108, 117, 125, 0.15);
+}
+
+.rdv-info:hover {
+background: #a8abae;
+cursor: pointer;
 }
 
 .rdv-info.animate {

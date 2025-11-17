@@ -12,7 +12,7 @@
         <div class="prestations-grid">
           <!-- Coupes & Coiffures -->
           <div class="prestation-category">
-            <h2>Coupes & Coiffures</h2>
+            <h2>Coupes & Coiffages</h2>
             <div class="prestations-list">
               <div class="prestation-item">
                 <div class="prestation-info">
